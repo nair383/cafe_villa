@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Café de La Villa</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fuentes elegantes y legibles -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Encabezado / Hero Responsivo -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>El Café de La Villa</h1>
+            <p class="tagline">Un excelente lugar para desayunar al aire libre</p>
+            <a href="#menu" class="btn">Ver la Carta</a>
+        </div>
+    </header>
+
+    <!-- Tarjetas de Información Rápida -->
+    <section class="info-section">
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Horario</h3>
+                <p>Abre pronto • 10:00 a.m.</p>
+            </div>
+            <div class="info-card">
+                <h3>Contacto</h3>
+                <p><a href="tel:+56963528503">+56 9 6352 8503</a></p>
+            </div>
+            <div class="info-card">
+                <h3>Ubicación</h3>
+                <p>La Calera 690, Ñuñoa<br>Región Metropolitana</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del Menú Estilo Pizarra -->
+    <section id="menu" class="menu-section">
+        <h2>Nuestra Carta</h2>
+        <p class="menu-subtitle">Disfruta de nuestras especialidades</p>
+
+        <div class="menu-container">
+            <!-- Cafés -->
+            <div class="menu-category">
+                <h3>Coffee</h3>
+                <ul>
+                    <li><span>Espresso (Simple / Doble)</span> <span>$2.300 / $3.100</span></li>
+                    <li><span>Americano</span> <span>$2.400</span></li>
+                    <li><span>Capuccino</span> <span>$2.700</span></li>
+                    <li><span>Latte</span> <span>$2.500</span></li>
+                    <li><span>Mocaccino</span> <span>$3.200</span></li>
+                    <li><span>Affogato</span> <span>$4.000</span></li>
+                </ul>
+                <p class="menu-note">* Cambios: Decaf +$500 | Leche Vegetal +$800</p>
+            </div>
+
+            <!-- Salados -->
+            <div class="menu-category">
+                <h3>Salado & Brunch</h3>
+                <ul>
+                    <li><span>Brunch</span> <span>$10.400</span></li>
+                    <li><span>Desayuno</span> <span>$7.800</span></li>
+                    <li><span>Paila huevo</span> <span>$4.800</span></li>
+                    <li><span>Sandwich mechada</span> <span>$6.700</span></li>
+                    <li><span>Sandwich seitan</span> <span>$7.200</span></li>
+                    <li><span>Bagel salmón</span> <span>$8.300</span></li>
+                </ul>
+            </div>
+
+            <!-- Dulces -->
+            <div class="menu-category">
+                <h3>Dulce</h3>
+                <ul>
+                    <li><span>Torta</span> <span>$4.300</span></li>
+                    <li><span>Cheesecake</span> <span>$4.500</span></li>
+                    <li><span>Kuhen / Pie</span> <span>$3.900</span></li>
+                    <li><span>Brownie</span> <span>$2.700</span></li>
+                    <li><span>Rollos de canela</span> <span>$2.000</span></li>
+                    <li><span>Media luna</span> <span>$900</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 El Café de La Villa. Todos los derechos reservados.</p>
+        <p>La Calera 690, 7760326 Ñuñoa, Región Metropolitana</p>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/56963528503?text=¡Hola!%20Me%20gustaría%20hacer%20una%20consulta%20o%20reserva." class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat de WhatsApp">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2a13 13 0 0 0-11.27 19.49L3 29l7.74-2a13 13 0 1 0 5.26-25zm0 24a11 11 0 0 1-5.61-1.54l-.4-.24-4.59 1.2 1.23-4.47-.26-.41A11 11 0 1 1 16 26zm6.39-8.7c-.35-.17-2.07-1-2.39-1.12s-.55-.17-.78.17-1 1.12-1.19 1.34-.44.25-.79.08a10 10 0 0 1-2.93-1.81 11.08 11.08 0 0 1-2-2.52c-.2-.35 0-.54.14-.73s.35-.41.52-.61a2.33 2.33 0 0 0 .35-.58.64.64 0 0 0 0-.58c-.08-.17-.78-1.88-1.07-2.57-.29-.67-.58-.58-.79-.59h-.67a1.29 1.29 0 0 0-.93.43A4 4 0 0 0 9 12.19a6.91 6.91 0 0 0 1.45 3.66c.18.24 2.78 4.25 6.75 6a14.22 14.22 0 0 0 4.51 1.66 3.64 3.64 0 0 0 1.67.1c.51-.07 1.57-.64 1.79-1.26a2.19 2.19 0 0 0 .15-1.26c-.08-.12-.31-.29-.66-.46z"/>
+        </svg>
+    </a>
+
+</body>
+</html>
